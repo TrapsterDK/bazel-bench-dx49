@@ -15,7 +15,7 @@ artifacts. The commits live in [devhusdk/bazel](https://github.com/devhusdk/baze
 | | commit | contents |
 |---|---|---|
 | base | `72737386f0` | devhusdk/bazel `main` at the base of #49 |
-| patched | `e89d8e409c` | base + #49 |
+| patched | `74f58c2b28` | base + #49 |
 
 ## Workload
 
