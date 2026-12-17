@@ -20,7 +20,7 @@ env:
   # base: devhusdk/bazel main at the base of #49
   SHA_base: 72737386f02b2438a438b58fb26dfea6154ac30f
   # patched: base + #49 (branch dx-remote-hits-lazy-build)
-  SHA_patched: 74f58c2b28a5ff6af3192e01e7c7d864a921b084
+  SHA_patched: b877125a8a11f6f1b20516e24e721bbdfb805fb7
   # Workload: protobuf v37.0
   PROTOBUF_SHA: 0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3
   BAZEL_REMOTE_VERSION: v2.6.4
